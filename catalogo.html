@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Catálogo - Livros & Letras</title>
+  <link rel="stylesheet" href="style.css">
+    <style>
+    /* Adição que garante o fundo em tela cheia e o footer no fim */
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background-image: url('src/estante.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    main {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Catálogo de Livros</h1>
+    <input type="text" id="buscar" placeholder="Buscar título..." onkeyup="filtrarLivros()">
+  </header>
+
+  <main>
+    <div id="lista-livros"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Livros & Letras</p>
+  </footer>
+
+  <!-- Certifique-se que o script está no mesmo diretório -->
+  <script src="script.js"></script>
+</body>
+</html>
